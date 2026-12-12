@@ -1,0 +1,10 @@
+{
+  "appId": "com.gymlog.pirate",
+  "appName": "Pirate Fit",
+  "webDir": "www",
+  "backgroundColor": "#050b14",
+  "android": {
+    "backgroundColor": "#050b14"
+  }
+}
+

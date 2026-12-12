@@ -1,0 +1,16 @@
+{
+  "name": "Pirate Fit",
+  "short_name": "Pirate Fit",
+  "description": "Pirate Fit, a pirate-adventure gym log: training days, routines, sets, rest timer, weekly progress and PRs.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050b14",
+  "theme_color": "#050b14",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,45 @@
+# Builds Pirate Fit for iPhone on a GitHub-hosted Mac and uploads an unsigned .ipa.
+# Run it from the repository's Actions tab ("Build iOS app", then "Run workflow").
+# Install the .ipa with Sideloadly or AltStore, which sign it with your own Apple ID.
+name: Build iOS app
+
+on:
+  workflow_dispatch:
+
+jobs:
+  ios:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Copy the web app into the iOS project
+        run: npx cap sync ios
+
+      - name: Build (unsigned)
+        run: |
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/App.xcarchive" archive \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
+
+      - name: Package .ipa
+        run: |
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$RUNNER_TEMP/App.xcarchive/Products/Applications/App.app" "$RUNNER_TEMP/ipa/Payload/"
+          cd "$RUNNER_TEMP/ipa" && zip -qr "$GITHUB_WORKSPACE/PirateFit-unsigned.ipa" Payload
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PirateFit-ios
+          path: PirateFit-unsigned.ipa

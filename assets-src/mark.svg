@@ -1,0 +1,24 @@
+<!-- skull over crossed barbells; drawn in a 1024 box, centred on 512,512 -->
+<g id="mark">
+  <g transform="rotate(35 512 512)">
+    <rect x="150" y="494" width="724" height="36" rx="18" fill="#c9ced6" stroke="#08131f" stroke-width="12"/>
+    <rect x="186" y="392" width="62" height="240" rx="14" fill="#c8202b" stroke="#08131f" stroke-width="14"/>
+    <rect x="254" y="424" width="44" height="176" rx="12" fill="#1f5fbf" stroke="#08131f" stroke-width="12"/>
+    <rect x="776" y="392" width="62" height="240" rx="14" fill="#c8202b" stroke="#08131f" stroke-width="14"/>
+    <rect x="726" y="424" width="44" height="176" rx="12" fill="#1f5fbf" stroke="#08131f" stroke-width="12"/>
+  </g>
+  <g transform="rotate(-35 512 512)">
+    <rect x="150" y="494" width="724" height="36" rx="18" fill="#c9ced6" stroke="#08131f" stroke-width="12"/>
+    <rect x="186" y="392" width="62" height="240" rx="14" fill="#e8ad2c" stroke="#08131f" stroke-width="14"/>
+    <rect x="254" y="424" width="44" height="176" rx="12" fill="#2e9e57" stroke="#08131f" stroke-width="12"/>
+    <rect x="776" y="392" width="62" height="240" rx="14" fill="#e8ad2c" stroke="#08131f" stroke-width="14"/>
+    <rect x="726" y="424" width="44" height="176" rx="12" fill="#2e9e57" stroke="#08131f" stroke-width="12"/>
+  </g>
+  <rect x="420" y="560" width="184" height="118" rx="34" fill="#f4ead6" stroke="#08131f" stroke-width="18"/>
+  <circle cx="512" cy="460" r="168" fill="#f4ead6" stroke="#08131f" stroke-width="18"/>
+  <rect x="432" y="566" width="160" height="60" fill="#f4ead6"/>
+  <ellipse cx="448" cy="470" rx="48" ry="56" fill="#08131f"/>
+  <ellipse cx="576" cy="470" rx="48" ry="56" fill="#08131f"/>
+  <path d="M512 532l-26 44h52z" fill="#08131f"/>
+  <path d="M462 632v40M512 632v44M562 632v40" stroke="#08131f" stroke-width="14" stroke-linecap="round"/>
+</g>

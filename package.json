@@ -1,0 +1,24 @@
+{
+  "name": "gym-log",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pirate Fit: a pirate-adventure gym log, packaged as an Android app with Capacitor and as an installable web app.",
+  "scripts": {
+    "icons": "python -I assets-src/build-images.py",
+    "sync": "npx cap sync android",
+    "apk": "npx cap sync android && cd android && .\\gradlew.bat assembleDebug",
+    "serve": "npx http-server www -p 8080 -c-1",
+    "ios": "npx cap sync ios && npx cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/cli": "^9.1.1",
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/ios": "^9.1.1",
+    "@capacitor/local-notifications": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0"
+  }
+}
